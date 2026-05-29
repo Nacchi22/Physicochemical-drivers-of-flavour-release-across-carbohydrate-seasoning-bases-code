@@ -2,7 +2,7 @@
 # LIBRARIES
 # ================================
 
-# Data handling (tables like Excel but smarter)
+# Data handling (tables like Excel)
 import pandas as pd
 
 # Numerical math (arrays, logs, square roots, etc.)
